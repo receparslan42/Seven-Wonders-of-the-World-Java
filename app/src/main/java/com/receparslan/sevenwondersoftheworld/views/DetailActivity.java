@@ -50,8 +50,6 @@ public class DetailActivity extends AppCompatActivity {
 
         // Set the properties of the information TextView
         informationTextView.setMovementMethod(new ScrollingMovementMethod()); // Set the movement method for the TextView
-        String info = "<p align=\"justify\">" + informationTextView.getText().toString();
-        informationTextView.setText(info);
 
         // Set the wonder's properties
         Intent intent = getIntent();

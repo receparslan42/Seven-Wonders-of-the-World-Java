@@ -1,6 +1,6 @@
 # Seven Wonders of the World (Android • Java)
 
-An Android application showcasing the Seven Wonders of the World. The app presents a scrollable list (RecyclerView) of wonders with name and index. Selecting an item navigates to a detail screen featuring the wonder's image, country, and a richly formatted description. Built with modern Android tooling (AGP 8.x, Material3 theme, View Binding) and a clean, minimal Java codebase.
+An Android application showcasing the Seven Wonders of the World. The app presents a scrollable list (RecyclerView) of wonders with name and index. Selecting an item navigates to a detail screen featuring the wonder's image, country, and a richly formatted description. Built with modern Android tooling (AGP 9.x, Material3 theme, View Binding) and a clean, minimal Java codebase.
 
 ## Features
 - RecyclerView list of the seven wonders with dynamic binding.
@@ -11,10 +11,10 @@ An Android application showcasing the Seven Wonders of the World. The app presen
 - Simple, immutable data model (`Wonder`).
 
 ## Tech Stack
-- Language: Java (source/target compatibility 1.8)
+- Language: Java (source/target compatibility 11)
 - Minimum SDK: 24 (Android 7.0)
-- Compile/Target SDK: 36
-- Build System: Gradle (Version Catalog + AGP 8.13.1)
+- Compile/Target SDK: 37
+- Build System: Gradle (Version Catalog + AGP 9.5.3)
 - UI: RecyclerView, GridLayoutManager (1 column), Material Components
 - Testing: JUnit 4, AndroidX Test, Espresso (dependencies declared)
 
@@ -39,13 +39,13 @@ LICENSE
 
 ## Getting Started
 ### Prerequisites
-- Android Studio (latest stable)
-- JDK 17 installed (Gradle/AGP 8.x require JDK 17; code targets Java 8 bytecode)
-- Android SDK Platform 36 + Build Tools installed
+- Android Studio Rabbit 2 (2026.2.2) or newer, required by Android Gradle Plugin 9.5
+- JDK 21 (downloaded automatically by Gradle if missing; command-line builds still need an installed Java 17 or newer to start Gradle)
+- Android SDK Platform 37 + Build Tools installed
 
 ### Clone & Open
 ```bash
-git clone https://github.com/receparslan4247/Seven-Wonders-of-the-World-Java.git
+git clone https://github.com/receparslan42/Seven-Wonders-of-the-World-Java.git
 cd Seven-Wonders-of-the-World-Java
 ```
 Open the project in Android Studio; Gradle sync should start automatically.
@@ -102,7 +102,7 @@ This project is licensed under the MIT License – see the [LICENSE](LICENSE) fi
 Created by **Recep Arslan**.
 
 ## Acknowledgments
-- Public domain / educational descriptive texts adapted for demo purposes.
+- Descriptions of the wonders are taken from Encyclopaedia Britannica's "New Seven Wonders of the World" list. They belong to Encyclopaedia Britannica and are not covered by this project's MIT License.
 - Android Jetpack & Material Components.
 
 ---
