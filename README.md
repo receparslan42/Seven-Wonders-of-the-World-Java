@@ -1,6 +1,6 @@
 # Seven Wonders of the World (Android • Java)
 
-An Android application showcasing the Seven Wonders of the World. The app presents a scrollable list (RecyclerView) of wonders with name and index. Selecting an item navigates to a detail screen featuring the wonder's image, country, and a richly formatted description. Built with modern Android tooling (AGP 9.x, Material3 theme, View Binding) and a clean, minimal Java codebase.
+An Android application showcasing the Seven Wonders of the World. The app presents a scrollable list (RecyclerView) of wonders with name and index. Selecting an item navigates to a detail screen featuring the wonder's image, country, and a scrollable description. Built with modern Android tooling (AGP 9.x, Material3 theme, View Binding) and a clean, minimal Java codebase.
 
 ## Features
 - RecyclerView list of the seven wonders with dynamic binding.
@@ -62,7 +62,7 @@ APK output: `app/build/outputs/apk/debug/app-debug.apk`.
 3. Or install the built debug APK via `adb install -r app/build/outputs/apk/debug/app-debug.apk`.
 
 ### Tests
-Unit tests (none yet authored beyond dependencies):
+Unit tests (only the default example test for now):
 ```powershell
 ./gradlew.bat test
 ```
